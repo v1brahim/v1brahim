@@ -1,16 +1,16 @@
-## Hi there 👋
+## Ibrahim El Hassani
 
-<!--
-**v1brahim/v1brahim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en L2 Informatique à l'Université de Reims Champagne-Ardenne, après une CPGE MP2I.
+Je cherche un **stage d'été 2027 (juin–août)** puis une **alternance de 2 ans dès septembre 2027** en systèmes et réseaux ou en cybersécurité.
 
-Here are some ideas to get you started:
+**Ce que j'utilise**
+- Systèmes : Windows Server, Active Directory (utilisateurs, groupes), Debian, Ubuntu, VMware
+- Programmation : C, OCaml (algorithmique en CPGE), Bash
+- Sécurité : labs PortSwigger Web Security Academy, challenges CTF
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projets**
+- [Cybersecurity](https://github.com/v1brahim/Cybersecurity) : mes fiches techniques (Active Directory, élévation de privilèges, outils de reconnaissance, automatisation Bash) et mes notes sur les labs PortSwigger « Server-side vulnerabilities ».
+- Home lab : Windows Server, Debian et Ubuntu sous VMware pour simuler un parc d'entreprise, avec un domaine Active Directory.
+- Agence Webready (2024) : création de l'activité, mise en ligne de sites pour des clients, gestion de l'hébergement et maintenance.
+
+📫 ibrahim.elhassani911@gmail.com
