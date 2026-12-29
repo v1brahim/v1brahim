@@ -2,7 +2,7 @@
 
 Étudiant en L2 Informatique à l'Université de Reims, après une prépa MP2I.
 
-Je cherche un **stage de juin à août 2027**, puis une **alternance de 2 ans à partir de septembre 2027** en support informatique, systèmes et réseaux ou cybersécurité. Je peux déménager partout en France.
+Je cherche un **stage de juin à août 2027**, puis une **alternance à partir de septembre 2027** en support informatique, systèmes et réseaux ou cybersécurité. Je peux déménager partout en France.
 
 **Ce que j'utilise**
 - Windows et Kali Linux (WSL2), un peu de Google Cloud Shell
